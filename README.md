@@ -16,9 +16,6 @@ An AI-powered Research & Knowledge Assistant that enables users to upload PDF do
 - ⚡ FastAPI REST API Backend
 
 ---
-
-
-
 ## 🏗️ System Architecture
 
 ```
