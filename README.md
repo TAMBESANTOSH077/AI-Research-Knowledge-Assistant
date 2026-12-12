@@ -16,6 +16,8 @@ An AI-powered Research & Knowledge Assistant that enables users to upload PDF do
 - 🌙 Modern React UI with Dark Mode
 - ⚡ FastAPI REST API Backend
 ---
+
+
 ## 🏗️ System Architecture
 
 ```
